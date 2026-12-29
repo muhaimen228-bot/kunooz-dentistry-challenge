@@ -1,1 +1,0 @@
-# kunooz-dentistry-challenge
